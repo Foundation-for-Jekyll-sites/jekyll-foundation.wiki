@@ -1,5 +1,3 @@
-## jekyll-build task
-
 We use Jekyll only to generate the HTML files.
 
 We explicitly don't want it to copy any assets to the build folder. Assets are handled by specific gulp tasks.
