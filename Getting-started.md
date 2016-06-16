@@ -51,6 +51,7 @@ We don't want to include unused CSS or JavaScript.
 	2. JavaScript in /gulp/config.yml in javascript.src (you need to restart gulp)  
 
 Customize the variables used by Foundation in the settings file located in /assets/scss/foundation/.  
+Copy the default settings from the foundation-sites package (/assets/vendor/foundation-sites/scss/settings/_settings.scss) and then change them to your needs.
 
 Place your custom sass in the subfolders of /assets/scss/. These folders follow the [SMACSS](https://smacss.com/) architecture. This should be the most scalable solution - from small to very large sites.  
 
