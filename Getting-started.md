@@ -25,7 +25,7 @@ Git clone this repository, or download it into a directory of your choice. Insid
 3. `bundle install` (reference: Gemfile and Gemfile.lock)  
 4. `composer install` (optional, reference: composer.json and composer.lock) 
 
-Do all that in one step: `make install`
+Do all that in one step: `make install` ('composer install' disabled by default)
 
 ## Usage
 
