@@ -9,8 +9,8 @@ To use this starter project, you'll need the following things installed on your 
 [Bundler](http://bundler.io/) - `gem install bundler` (mac users may need sudo)  
 
 [NodeJS](http://nodejs.org) - use the installer.  
+[Yarn](https://yarnpkg.com/en/docs/install) - follow installation instructions
 [GulpJS](https://github.com/gulpjs/gulp) - `npm install -g gulp` (mac users may need sudo)  
-[Bower](http://bower.io/) - `npm install -g bower`
 
 ### Optional
 [Composer](https://getcomposer.org) (installs PHPMailer)  
@@ -20,20 +20,19 @@ To use this starter project, you'll need the following things installed on your 
 ## Local Installation
 
 Git clone this repository, or download it into a directory of your choice. Inside the directory run   
-1. `bower install` (reference: .bowerrc and bower.json)  
-2. `npm install` (reference: package.json)  
-3. `bundle install` (reference: Gemfile and Gemfile.lock)  
-4. `composer install` (optional, reference: composer.json and composer.lock) 
+1. `yarn` (reference: package.json)  
+2. `bundle install` (reference: Gemfile and Gemfile.lock)  
+3. `composer install` (optional, reference: composer.json and composer.lock) 
 
 Do all that in one step: `make install` ('composer install' disabled by default)
 
 ## Usage
 
 ### Tasks
-`npm start`  
+`yarn start`  
 This will build your Jekyll site, give you file watching, browser synchronization, auto-rebuild, CSS injecting, Sass sourcemaps etc.
 
-`npm run build`  
+`yarn build`  
 This builds your site for production, with minified CSS and JavaScript. Run this before you deploy your site!
 
 `http://127.0.0.1.xip.io:3000`  
@@ -51,7 +50,7 @@ We don't want to include unused CSS or JavaScript.
 	2. JavaScript in /gulp/config.yml in javascript.src (you need to restart gulp)  
 
 Customize the variables used by Foundation in the settings file located in /assets/scss/foundation/.  
-Copy the default settings from the foundation-sites package (/assets/vendor/foundation-sites/scss/settings/_settings.scss) and then change them to your needs.
+Copy the default settings from the foundation-sites package (/node_modules/foundation-sites/scss/settings/_settings.scss) and then change them to your needs.
 
 Place your custom sass in the subfolders of /assets/scss/. These folders follow the [SMACSS](https://smacss.com/) architecture. This should be the most scalable solution - from small to very large sites.  
 
