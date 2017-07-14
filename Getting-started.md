@@ -9,7 +9,7 @@ To use this starter project, you'll need the following things installed on your 
 [Bundler](http://bundler.io/) - `gem install bundler` (mac users may need sudo)  
 
 [NodeJS](http://nodejs.org) - use the installer.  
-[Yarn](https://yarnpkg.com/en/docs/install) - follow installation instructions
+[Yarn](https://yarnpkg.com/en/docs/install) - follow installation instructions  
 [GulpJS](https://github.com/gulpjs/gulp) - `npm install -g gulp` (mac users may need sudo)  
 
 ### Optional
